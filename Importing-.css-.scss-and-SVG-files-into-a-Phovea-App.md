@@ -1,5 +1,5 @@
 
-#.css/.scss files
+# .css/.scss files
 
 Webpack goes through all the dependencies in package.json and bundles and compiles the matching files together to create a `style.css` file. This file is then imported in index.html with the script tag
 
@@ -20,7 +20,7 @@ Once you have all your imports set within the styles.scss file, you can import i
 
     import './style.scss';
 
-#SVG Files
+# SVG Files
 
 In order to import SVG Files, you must first modify the tsd.d.ts file to allow an override on the webpack config for these imports: 
 
