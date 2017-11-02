@@ -10,6 +10,7 @@ Webpack goes through all the dependencies in package.json and bundles and compil
 In order to include any custom .css/.scss, the recommended approach is to import all custom (project specific) css and scss files in the correct order within the styles.scss file (which lives in /src). 
 
 The syntax for importing within a .scss file is: 
+
     @import "styles/mySCSS file";
 
 A note on the filename/extension. You don't need to include the extension if there is only one file with that name in the directory. However, if you have a myStyles.css and myStyles.scss, you need to specify the extension you want to import. 
