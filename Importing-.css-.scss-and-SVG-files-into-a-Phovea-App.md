@@ -1,3 +1,5 @@
+# SCSS file
+[SASS/SCSS](http://sass-lang.com/) is a language on top of CSS for styling HTML. Similar to TypeScript, every valid CSS clause is a valid SCSS clause. In addition, several features are added that simplifies the creation.
 
 # .css/.scss files
 
