@@ -149,11 +149,11 @@ The `phovea_security_flask` module is a generic implementation for handling secu
 In addition, security stores are used to actually verify user given by username and password. `phovea_security_flask` comes with a default implementation based on an encrypted configuration.
 [`phovea_security_store_ldap`](https://github.com/phovea/phovea_security_store_ldap/) is an implementation based on LDAP. 
 
-The default security provider will be used if no other one is included in the build. Users are configured in the configuration of the application. By default, two users are defined in the default configuration located at [config.json](https://github.com/phovea/phovea_security_flask/blob/develop/phovea_security_flask/config.json). 
+The default security provider will be used if no other one is included in the build. Users are configured in the configuration file of the application. By default, two users are defined in the default configuration located at [config.json](https://github.com/phovea/phovea_security_flask/blob/develop/phovea_security_flask/config.json). 
  * admin/admin
  * sam/sam
  
-Salt and passwords can be generated using the (`encryptor.py`)(https://github.com/phovea/phovea_security_flask/blob/develop/encryptor.py) utility script. 
+Salt and passwords can be generated using the [`encryptor.py`](https://github.com/phovea/phovea_security_flask/blob/develop/encryptor.py) utility script. 
 As an alternative the dummy store supports configuring the users via environment variables. During startup it looks for all environment variables starting with `PHOVEA_USER_`. For each matching environment variable a user is generated. The environment variable has to follow the following pattern
 ```bash
 PHOVEA_USER_<username>="<salt>;<encrypted_password>[;<role>]*"
