@@ -1,5 +1,3 @@
-# PyCharm debugging
-
 In order to debug the server using PyCharm you need to do two things:
 
 1. [Prepare environment](#prepare-environment)
