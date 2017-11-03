@@ -103,9 +103,9 @@ menu.on(LoginMenu.EVENT_LOGGED_OUT, () => {
 
 We extend the Phovea app header by adding a login menu element to the right menu. The LoginMenu handles the whole login process and fires two events: `LoginMenu.EVENT_LOGGED_IN` and `LoginMenu.EVENT_LOGGED_OUT` accordingly. After updating the application a new item pops up in the right menu bar as in the following screenshots: 
 
-[[./images/integrate_security_provider/login_button.png]]
+[[images/integrate_security_provider/login_button.png]]
 
-[[./images/integrate_security_provider/login_dialog.png]]
+[[images/integrate_security_provider/login_dialog.png]]
 
 ## Check security on client side
 
