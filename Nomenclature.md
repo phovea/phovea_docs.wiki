@@ -1,4 +1,3 @@
-# Nomenclature
 Within the documentation and tutorials several terms are used. This section clarifies these terms and the relationship among them.
 
 ## Plugin
