@@ -156,12 +156,12 @@ The default security provider will be used if no other one is included in the bu
 Salt and passwords can be generated using the [`encryptor.py`](https://github.com/phovea/phovea_security_flask/blob/develop/encryptor.py) utility script. 
 As an alternative the dummy store supports configuring the users via environment variables. During startup it looks for all environment variables starting with `PHOVEA_USER_`. For each matching environment variable a user is generated. The environment variable has to follow the following pattern
 ```bash
-PHOVEA_USER_<username>="<salt>;<encrypted_password>[;<role>]*"
+PHOVEA_USER_<username>=<salt>;<encrypted_password>[;<role>]*
 ```
 
 e.g. for the configured admin account:
 ```bash
-PHOVEA_USER_admin="dcf46ce914154a44b1557eba91c1f50d;e464485eeeca97927191bd77e38137cc5870c53efb05c8ec027faa8d47f0c0ee23e733ea5e494cb045ca46b0f3b6f695b7261a34f46ba3797cde67724d78522a;admin"
+PHOVEA_USER_admin=dcf46ce914154a44b1557eba91c1f50d;e464485eeeca97927191bd77e38137cc5870c53efb05c8ec027faa8d47f0c0ee23e733ea5e494cb045ca46b0f3b6f695b7261a34f46ba3797cde67724d78522a;admin
 ```
 
 
