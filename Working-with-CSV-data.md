@@ -1,5 +1,3 @@
-# Working with CSV data
-
 In this tutorial we describe you how you can import your CSV data into a Phovea application and what the different types of CSV data are.
 
 ## Preperation
