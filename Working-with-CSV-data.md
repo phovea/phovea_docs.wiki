@@ -30,7 +30,7 @@ user_9, User J, 94
 ---
 **Heads up!**
 
-Phovea requires an `id` column as first column for this data type! 
+Phovea requires an `id` column as first column for this data type (i.e, `string` or `int`)!
 
 ---
 
@@ -119,7 +119,7 @@ user_9, 72, 69, 23, 57, 53, 56
 ---
 **Heads up!**
 
-Phovea requires an `id` column as first column for this data type!
+Phovea requires an `id` column as first column for this data type (i.e, `string` or `int`)!
 
 ---
 
