@@ -65,7 +65,7 @@ Now we have to register this file in the `index.json` and add some metadata.
 ]
 ```
 
-Make sure to add an `idtype` and the `size` of the table. Each column contains of a name that is used for later reference, and a value type (i.e., `string`, `int`, `real`).
+For this example we assume that the `index.json` and the `users.csv` are stored in the same `data` directory. Otherwise you can adapt the path to the CSV file. Make sure to add an `idtype` and the `size` of the table. Each column contains of a name that is used for later reference, and a value type (i.e., `string`, `int`, `real`).
 
 ---
 **Heads up!**
