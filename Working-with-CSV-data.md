@@ -163,4 +163,4 @@ You can access the data now directly from the Phovea REST API.
 
 ## Stratification
 
-
+TODO
