@@ -14,17 +14,17 @@ A table contains multiple columns with different data types in one CSV file (e.g
 Place this `users.csv` in your data directory:
 
 ```csv
-id, username, age
-0, User A, 18
-1, User B, 54
-2, User C, 47
-3, User D, 27
-4, User E, 58
-5, User F, 29
-6, User G, 68
-7, User H, 34
-8, User I, 21
-9, User J, 94
+user_id, username, age
+user_0, User A, 18
+user_1, User B, 54
+user_2, User C, 47
+user_3, User D, 27
+user_4, User E, 58
+user_5, User F, 29
+user_6, User G, 68
+user_7, User H, 34
+user_8, User I, 21
+user_9, User J, 94
 ```
 
 ---
@@ -39,8 +39,8 @@ Now we have to register this file in the `index.json` and add some metadata.
 ```json
 [
   {
-    "name": "users",
-    "description": "data about our users",
+    "name": "User Data",
+    "description": "Some user attributes",
     "path": "users.csv",
     "separator": ",",
     "type": "table",
@@ -98,6 +98,51 @@ You can access the data now directly from the Phovea REST API.
 
 ## Matrix
 
+In contrast to a [table](#table) all columns of a matrix have the same data type (e.g., `int` or `real`).
+
+Place this `time-series.csv` in your data directory:
+
+```csv
+user_id, 2010, 2011, 2012, 2013, 2014, 2015
+user_0, 18, 34, 57, 32, 25, 46
+user_1, 95, 41, 15, 43, 82, 44
+user_2, 57, 46, 37, 54, 25, 86
+user_3, 34, 93, 68, 41, 54, 18
+user_4, 68, 23, 32, 69, 12, 39
+user_5, 34, 12, 49, 80, 11, 58
+user_6, 21, 58, 30, 99, 68, 17
+user_7, 84, 85, 60, 48, 48, 38
+user_8, 71, 17, 48, 20, 60, 39
+user_9, 72, 69, 23, 57, 53, 56
+```
+
+---
+**Heads up!**
+
+Phovea requires an `id` column as first column for this data type!
+
+---
+
+Now we have to register this file in the `index.json` and add some metadata.
+
+```json
+[
+  {
+    "name": "Performance Time Series",
+    "description": "User performance over time",
+    "path": "time-series.csv",
+    "separator": ",",
+    "type": "matrix",
+    "size": [10, 6],
+    "rowtype": "Users",
+    "coltype": "Years",
+    "value": {
+      "type": "int",
+      "range": [0, 100]
+    }
+  }
+]
+```
 
 
 
