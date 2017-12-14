@@ -145,6 +145,21 @@ Now we have to register this file in the `index.json` and add some metadata.
 ```
 
 
+You can access the data now directly from the Phovea REST API.
+
+**Dataset**
+
+* `/api/dataset/` returns the metadata of all available datasets including an automatically generated `id`
+* `/api/dataset/<dataset_id>` and `/api/dataset/matrix/<dataset_id>/data` return the formatted data for the given dataset id
+* `/api/dataset/matrix/<dataset_id>` returns the metadata for the given dataset id
+* `/api/dataset/matrix/<dataset_id>/rows` returns a list of all row ids from the dataset
+* `/api/dataset/matrix/<dataset_id>/rowIds` returns the ids in the Phovea range format (e.g., `(0:10)`)
+* `/api/dataset/matrix/<dataset_id>/cols` returns a list of all column ids from the dataset
+* `/api/dataset/matrix/<dataset_id>/colIds` returns the ids in the Phovea range format (e.g., `(0:10)`)
+* `/api/dataset/matrix/<dataset_id>/raw` returns the JSON data for the given dataset id
+* `/api/dataset/matrix/<dataset_id>/hist` returns a histogram for the matrix data
+* `/api/dataset/matrix/<dataset_id>/stats` returns statistical values of the matrix data (e.g., q1, q3, min, max, sum, median, mean, skewness)
+
 
 ## Stratification
 
