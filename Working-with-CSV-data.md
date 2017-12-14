@@ -5,7 +5,7 @@ In this tutorial we describe you how you can import your CSV data into a Phovea 
 1. Create a new `data` directory in your phovea application directory
 2. Create a new `my_phovea_app/data/index.json`, that will contain an array of metadata for the CSV files
 
-Below we distinguish between different data types: [Table](#table), [Matrix](#matrix), and [Stratification](#stratification).
+Below we distinguish between different data types: [Table](#table), [Matrix](#matrix), [Vector](#vector), and [Stratification](#stratification).
 
 ## Table
 
@@ -159,6 +159,11 @@ You can access the data now directly from the Phovea REST API.
 * `/api/dataset/matrix/<dataset_id>/raw` returns the JSON data for the given dataset id
 * `/api/dataset/matrix/<dataset_id>/hist` returns a histogram for the matrix data
 * `/api/dataset/matrix/<dataset_id>/stats` returns statistical values of the matrix data (e.g., q1, q3, min, max, sum, median, mean, skewness)
+
+
+## Vector
+
+TODO
 
 
 ## Stratification
