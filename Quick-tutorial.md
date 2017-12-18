@@ -27,7 +27,7 @@ Client Only: N
 Add nesessary libraries
 Plugin name: test
 Description: A simple test application
-Leave all other fields as is (just press Enter)
+Leave all other fields as they are (just press Enter)
 ```
 
 ### Commit changes
@@ -40,7 +40,23 @@ If you now go to your Github _Test_ repository, you should see the project the p
 
 # Switch to development branches
 In package.json, change under _dependencies_ all phovea references to development.
+TODO: explain why this is necessary
 ```
 "phovea_core": "0.1.0" -> "phovea_core":github:phovea/phovea_core#develop"
 "phovea_ui": "0.1.0" -> "phovea_ui":github:phovea/phovea_ui#develop"
 ```
+
+### Initialize product
+```
+cd test_product
+yo phovea:init-product
+Plugin name: test_product
+Description: A test product
+Leave project homepage and author's credential as they are
+Service type: Web
+Service name: Testservice
+Primary respository: git clone https://github.com/<path>/test.git
+Primary repository branch: master
+Additional plugins: ENTER
+Add custom additional plugins: N
+Add another service: N
