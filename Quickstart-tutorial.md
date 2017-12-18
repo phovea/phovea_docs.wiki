@@ -47,6 +47,15 @@ git push
 ```
 If you now go to your Github _Test_ repository, you should see the project the project files and a Readme that explains the installation process.
 
+### Create development branch
+Stay in the _test_ folder and enter following commands:
+```
+git checkout -b develop
+git commit -m "New development branch"
+git push --set-upstream origin develop
+
+```
+
 ### Initialize product
 ```
 cd test_product
