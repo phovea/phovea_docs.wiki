@@ -115,7 +115,7 @@ cd workspace
 Setup workspace from product definition
 ---------------------------------------
 
-The generator contains a special command to setup a workspace based on a Phovea product definition. This will clone all the repositories, download data packages, install dependencies, and build docker for you. By convention, product definition repositories are ending with the `_product` suffix. For example, setting up the workspace for TaCo:
+The generator contains a special command to setup a workspace based on a Phovea [product](https://github.com/phovea/phovea_docs/wiki/Nomenclature#product) definition. This will clone all the repositories, download data packages, install dependencies, and build docker for you. By convention, product definition repositories are ending with the `_product` suffix. For example, setting up the workspace for TaCo:
 
 ```
 yo phovea:setup-workspace taco_product
