@@ -19,5 +19,5 @@ Create repository for application. The application repository is the place where
 2. Clone it locally: Open a terminal and enter: `git clone https://github.com/<path>/test_product.git`
 
 ### Initialize application
-`cd test`
-`yo phovea:init-app`
+```cd test
+yo phovea:init-app```
