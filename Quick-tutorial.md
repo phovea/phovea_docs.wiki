@@ -63,5 +63,5 @@ Add another service: N
 ```
 
 ### Switch to development
-Open phovea_product.json. 
+Open phovea_product.json. Edit
 `"branch": "master" -> "branch": "develop"`
