@@ -22,4 +22,10 @@ Create repository for application. The application repository is the place where
 ```
 cd test
 yo phovea:init-app
+Application Title: Test
+Client Only: N
+Add nesessary libraries
+Plugin name: test
+Description: A simple test application
+Leave all other fields as is (just press Enter)
 ```
