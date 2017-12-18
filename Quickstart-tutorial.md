@@ -1,5 +1,5 @@
 ## How to set up a client/server application
-This tutorial shows how to set up a simple client/server example application using Phovea. 
+This tutorial shows how to set up a simple client/server application using Phovea. 
 The name of the example application is "Test". 
 
 ### Install the phovea-generator
