@@ -38,7 +38,7 @@ git push
 ```
 If you now go to your Github _Test_ repository, you should see the project the project files and a Readme that explains the installation process.
 
-#Switch to development branch
+# Switch to development branches
 Replace under _dependencies_ all phovea libraries to development.
 ```
 "phovea_core": "0.1.0" -> "phovea_core":github:phovea/phovea_core#develop"
