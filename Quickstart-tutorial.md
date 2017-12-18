@@ -85,7 +85,7 @@ mkdir workspace
 cd workspace
 ```
 
-Use phovea generator to create workspace.
+### Use phovea generator to create workspace
 ```
 yo phovea:setup-workspace <username or organization>/test_product
 SSH clone: No
