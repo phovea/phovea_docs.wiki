@@ -65,3 +65,17 @@ Add another service: N
 ### Switch to development
 Open phovea_product.json. Edit
 `"branch": "master" -> "branch": "develop"`
+
+### Create Workspace
+Create new folder named _workspace_ and switch to it.
+```
+mkdir workspace
+cd workspace
+```
+
+Use phovea generator to create workspace.
+```
+yo phovea:setup-workspace "test_product.git"
+SSH clone: Yes
+```
+
