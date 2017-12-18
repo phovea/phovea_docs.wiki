@@ -74,7 +74,7 @@ cd workspace
 
 Use phovea generator to create workspace.
 ```
-yo phovea:setup-workspace "test_product.git"
-SSH clone: Yes
+yo phovea:setup-workspace <username>/test_product
+SSH clone: No
 ```
 
