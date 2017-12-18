@@ -20,4 +20,4 @@ Create repository for application. The application repository is the place where
 
 ### Initialize application
 `cd test`
-´yo phovea:init-app´
+`yo phovea:init-app`
