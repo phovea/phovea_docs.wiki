@@ -1,4 +1,6 @@
 ## How to set up a client/server application
+This tutorial shows how to set up a simple client/server example application using Phovea. 
+The name of the example application is "Test". 
 
 ### Install the phovea-generator
 
@@ -7,7 +9,10 @@
  npm install -g github:phovea/generator-phovea
 ```
 
-### Create repositories
+### Create application repository
 Create repository for application. The application repository is the place where the whole application code resides.
-1. Go to github.com and create a new repository
-2. Clone it locally: Open a terminal and enter: `git clone https://github.com/<path>.git`
+1. Go to github.com and create a new repository. Name the repository "test"
+2. Clone it locally: Open a terminal and enter: `git clone https://github.com/<path>/test.git`
+
+### Create a [https://github.com/phovea/phovea_docs/wiki/Nomenclature#product](product) repository
+1. Go to github.com and create a new repository. Name the repository "test_product". The __product_  suffix is important so that Phovea knows that it is a Product.
