@@ -22,6 +22,9 @@ Create repository for application. The application repository is the place where
 ```
 cd test
 yo phovea:init-app
+```
+Follow the wizard.
+```
 Application Title: Test
 Client Only: N
 Add nesessary libraries
@@ -49,6 +52,9 @@ In package.json, change under _dependencies_ all phovea references to develop br
 ```
 cd test_product
 yo phovea:init-product
+```
+Follow the wizard.
+```
 Plugin name: test_product
 Description: A test product
 Leave project homepage and author's credential as they are
