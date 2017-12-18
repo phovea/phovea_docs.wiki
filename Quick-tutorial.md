@@ -16,3 +16,5 @@ Create repository for application. The application repository is the place where
 
 ### Create a [https://github.com/phovea/phovea_docs/wiki/Nomenclature#product](product) repository
 1. Go to github.com and create a new repository. Name the repository "test_product". The __product_  suffix is important so that Phovea knows that it is a Product.
+
+[www.gmx.at](GMX)
