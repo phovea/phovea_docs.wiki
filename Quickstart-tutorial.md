@@ -99,3 +99,8 @@ yo phovea:setup-workspace <username or organization>/test_product
 SSH clone: No
 ```
 
+### Start docker
+```
+cd workspace\test
+docker-compose up
+```
