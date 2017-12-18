@@ -2,5 +2,5 @@
 
 ### Install the phovea-generator
 
-1. npm install -g yo
-2. npm install -g github:phovea/generator-phovea
+`npm install -g yo
+ npm install -g github:phovea/generator-phovea`
