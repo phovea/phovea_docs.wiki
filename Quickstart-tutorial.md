@@ -12,11 +12,11 @@ The name of the example application is "Test".
 ### Create application repository
 Create repository for application. The application repository is the place where the whole application code resides.
 1. Go to github.com and create a new repository. Name the repository "test". Don't create a README.
-2. Clone it locally: Open a terminal and enter: `git clone https://github.com/<path>/test.git`
+2. Clone it locally: Open a terminal and enter: `git clone https://github.com/<username or organization>/test.git`
 
 ### Create a [product](https://github.com/phovea/phovea_docs/wiki/Nomenclature#product) repository
 1. Go to github.com and create a new repository. Name the repository "test_product". The __product_  suffix is important so that Phovea knows that it is a Product. Don't create a README.
-2. Clone it locally: Open a terminal and enter: `git clone https://github.com/<path>/test_product.git`
+2. Clone it locally: Open a terminal and enter: `git clone https://github.com/<username or organization>/test_product.git`
 
 ### Initialize application
 ```
@@ -59,7 +59,7 @@ Description: A test product
 Leave project homepage and author's credential as they are
 Service type: Web
 Service name: Testservice
-Primary respository: git clone https://github.com/<path>/test.git
+Primary respository: <username or organization>/test
 Primary repository branch: master
 Additional plugins: ENTER
 Add custom additional plugins: N
