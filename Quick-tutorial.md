@@ -65,6 +65,9 @@ Add another service: N
 Open phovea_product.json. Edit
 `"branch": "master" -> "branch": "develop"`
 
+### Push to server
+TODO
+
 ### Create Workspace
 Create new folder named _workspace_ and switch to it.
 ```
