@@ -60,3 +60,7 @@ Primary repository branch: master
 Additional plugins: ENTER
 Add custom additional plugins: N
 Add another service: N
+
+### Switch to development
+Open phovea_product.json. 
+`"branch": "master" -> "branch": "develop"`
