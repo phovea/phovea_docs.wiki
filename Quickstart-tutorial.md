@@ -69,15 +69,17 @@ Leave project homepage and author's credential as they are
 Service type: Web
 Service name: Testservice
 Primary respository: <username or organization>/test
-Primary repository branch: master
+Primary repository branch: develop
 Additional plugins: ENTER
 Add custom additional plugins: N
-Add another service: N
+Add another service: y
+Service type: Rest-API
+Service name: test_server
+primary repository: phovea/phovea_server
+primary repository branch: develop
+Add custom additional plugin? N
+Add another service? N
 ```
-
-### Switch to development
-Open phovea_product.json. Edit
-`"branch": "master" -> "branch": "develop"`
 
 ### Commit changes
 ```
