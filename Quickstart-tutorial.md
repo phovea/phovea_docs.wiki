@@ -106,3 +106,8 @@ SSH clone: No
 cd workspace\test
 docker-compose up
 ```
+
+Note: 
+* For docker, you need hardware virtualization enabled.
+* If you encounter the following error under Windows: _ERROR: for <test_api_1>  Cannot create container for service api: Drive has not been shared _ Click on the whale symbol in the taskbar -> Settings -> Shared Drives -> Enable
+
