@@ -1,6 +1,6 @@
 ## How to set up a client/server application
 This tutorial shows how to set up a simple client/server application using Phovea. 
-The name of the example application is "Test". 
+The name of the example application is "Test" but you can name it as you like of course.
 
 ### Install the phovea-generator
 
@@ -110,4 +110,10 @@ docker-compose up
 Note: 
 * For docker, you need hardware virtualization enabled.
 * If you encounter the following error under Windows: _ERROR: for <test_api_1>  Cannot create container for service api: Drive has not been shared _ Click on the whale symbol in the taskbar -> Settings -> Shared Drives -> Enable
+
+### Start Webapplication
+```
+cd workspace\test
+npm run start:test
+```
 
