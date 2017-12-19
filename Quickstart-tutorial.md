@@ -42,7 +42,7 @@ In package.json, change under _dependencies_ all phovea references to develop br
 ### Commit changes
 ```
 git add *
-git commit -m "Initial commit
+git commit -m "Initial commit"
 git push
 ```
 If you now go to your Github _Test_ repository, you should see the project the project files and a Readme that explains the installation process.
