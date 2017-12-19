@@ -116,7 +116,7 @@ Note:
 cd workspace\test
 npm run start:test
 ```
-Open PyCharm and open the project in _workspace/test_.
+Open PyCharm and open the project which is located in _workspace/test_.
 You can delete the test and test_product folders, since the whole application code is available in the workspace folder. Modify/extend you project as needed and commit your changes to the github repository.
 
 Note:
