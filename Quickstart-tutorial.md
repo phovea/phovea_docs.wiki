@@ -104,7 +104,7 @@ SSH clone: No
 ### Start docker
 ```
 cd workspace\test
-docker-compose up
+docker-compose up -d
 ```
 
 Note: 
